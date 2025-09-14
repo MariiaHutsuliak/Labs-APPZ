@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+<meta name="generator" content="pdoc3 0.11.6">
+<title>SportClub.equipment API documentation</title>
+<meta name="description" content="">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/10up-sanitize.css/13.0.0/sanitize.min.css" integrity="sha512-y1dtMcuvtTMJc1yPgEqF0ZjQbhnc/bFhyvIyVNb9Zk5mIGtqVaAB1Ttl28su8AvFMOY0EwRbAe+HCLqj6W7/KA==" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/10up-sanitize.css/13.0.0/typography.min.css" integrity="sha512-Y1DYSb995BAfxobCkKepB1BqJJTPrOp3zPL74AWFugHHmmdcvO+C48WLrUOlhGMc0QG7AE3f7gmvvcrmX2fDoA==" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css" crossorigin>
+<style>:root{--highlight-color:#fe9}.flex{display:flex !important}body{line-height:1.5em}#content{padding:20px}#sidebar{padding:1.5em;overflow:hidden}#sidebar > *:last-child{margin-bottom:2cm}.http-server-breadcrumbs{font-size:130%;margin:0 0 15px 0}#footer{font-size:.75em;padding:5px 30px;border-top:1px solid #ddd;text-align:right}#footer p{margin:0 0 0 1em;display:inline-block}#footer p:last-child{margin-right:30px}h1,h2,h3,h4,h5{font-weight:300}h1{font-size:2.5em;line-height:1.1em}h2{font-size:1.75em;margin:2em 0 .50em 0}h3{font-size:1.4em;margin:1.6em 0 .7em 0}h4{margin:0;font-size:105%}h1:target,h2:target,h3:target,h4:target,h5:target,h6:target{background:var(--highlight-color);padding:.2em 0}a{color:#058;text-decoration:none;transition:color .2s ease-in-out}a:visited{color:#503}a:hover{color:#b62}.title code{font-weight:bold}h2[id^="header-"]{margin-top:2em}.ident{color:#900;font-weight:bold}pre code{font-size:.8em;line-height:1.4em;padding:1em;display:block}code{background:#f3f3f3;font-family:"DejaVu Sans Mono",monospace;padding:1px 4px;overflow-wrap:break-word}h1 code{background:transparent}pre{border-top:1px solid #ccc;border-bottom:1px solid #ccc;margin:1em 0}#http-server-module-list{display:flex;flex-flow:column}#http-server-module-list div{display:flex}#http-server-module-list dt{min-width:10%}#http-server-module-list p{margin-top:0}.toc ul,#index{list-style-type:none;margin:0;padding:0}#index code{background:transparent}#index h3{border-bottom:1px solid #ddd}#index ul{padding:0}#index h4{margin-top:.6em;font-weight:bold}@media (min-width:200ex){#index .two-column{column-count:2}}@media (min-width:300ex){#index .two-column{column-count:3}}dl{margin-bottom:2em}dl dl:last-child{margin-bottom:4em}dd{margin:0 0 1em 3em}#header-classes + dl > dd{margin-bottom:3em}dd dd{margin-left:2em}dd p{margin:10px 0}.name{background:#eee;font-size:.85em;padding:5px 10px;display:inline-block;min-width:40%}.name:hover{background:#e0e0e0}dt:target .name{background:var(--highlight-color)}.name > span:first-child{white-space:nowrap}.name.class > span:nth-child(2){margin-left:.4em}.inherited{color:#999;border-left:5px solid #eee;padding-left:1em}.inheritance em{font-style:normal;font-weight:bold}.desc h2{font-weight:400;font-size:1.25em}.desc h3{font-size:1em}.desc dt code{background:inherit}.source > summary,.git-link-div{color:#666;text-align:right;font-weight:400;font-size:.8em;text-transform:uppercase}.source summary > *{white-space:nowrap;cursor:pointer}.git-link{color:inherit;margin-left:1em}.source pre{max-height:500px;overflow:auto;margin:0}.source pre code{font-size:12px;overflow:visible;min-width:max-content}.hlist{list-style:none}.hlist li{display:inline}.hlist li:after{content:',\2002'}.hlist li:last-child:after{content:none}.hlist .hlist{display:inline;padding-left:1em}img{max-width:100%}td{padding:0 .5em}.admonition{padding:.1em 1em;margin:1em 0}.admonition-title{font-weight:bold}.admonition.note,.admonition.info,.admonition.important{background:#aef}.admonition.todo,.admonition.versionadded,.admonition.tip,.admonition.hint{background:#dfd}.admonition.warning,.admonition.versionchanged,.admonition.deprecated{background:#fd4}.admonition.error,.admonition.danger,.admonition.caution{background:lightpink}</style>
+<style media="screen and (min-width: 700px)">@media screen and (min-width:700px){#sidebar{width:30%;height:100vh;overflow:auto;position:sticky;top:0}#content{width:70%;max-width:100ch;padding:3em 4em;border-left:1px solid #ddd}pre code{font-size:1em}.name{font-size:1em}main{display:flex;flex-direction:row-reverse;justify-content:flex-end}.toc ul ul,#index ul ul{padding-left:1em}.toc > ul > li{margin-top:.5em}}</style>
+<style media="print">@media print{#sidebar h1{page-break-before:always}.source{display:none}}@media print{*{background:transparent !important;color:#000 !important;box-shadow:none !important;text-shadow:none !important}a[href]:after{content:" (" attr(href) ")";font-size:90%}a[href][title]:after{content:none}abbr[title]:after{content:" (" attr(title) ")"}.ir a:after,a[href^="javascript:"]:after,a[href^="#"]:after{content:""}pre,blockquote{border:1px solid #999;page-break-inside:avoid}thead{display:table-header-group}tr,img{page-break-inside:avoid}img{max-width:100% !important}@page{margin:0.5cm}p,h2,h3{orphans:3;widows:3}h1,h2,h3,h4,h5,h6{page-break-after:avoid}}</style>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js" integrity="sha512-D9gUyxqja7hBtkWpPWGt9wfbfaMGVt9gnyCvYa+jojwwPHLCzUm5i8rpk7vD7wNee9bA35eYIjobYPaQuKS1MQ==" crossorigin></script>
+<script>window.addEventListener('DOMContentLoaded', () => {
+hljs.configure({languages: ['bash', 'css', 'diff', 'graphql', 'ini', 'javascript', 'json', 'plaintext', 'python', 'python-repl', 'rust', 'shell', 'sql', 'typescript', 'xml', 'yaml']});
+hljs.highlightAll();
+/* Collapse source docstrings */
+setTimeout(() => {
+[...document.querySelectorAll('.hljs.language-python > .hljs-string')]
+.filter(el => el.innerHTML.length > 200 && ['"""', "'''"].includes(el.innerHTML.substring(0, 3)))
+.forEach(el => {
+let d = document.createElement('details');
+d.classList.add('hljs-string');
+d.innerHTML = '<summary>"""</summary>' + el.innerHTML.substring(3);
+el.replaceWith(d);
+});
+}, 100);
+})</script>
+</head>
+<body>
+<main>
+<article id="content">
+<header>
+<h1 class="title">Module <code>SportClub.equipment</code></h1>
+</header>
+<section id="section-intro">
+</section>
+<section>
+</section>
+<section>
+</section>
+<section>
+</section>
+<section>
+<h2 class="section-title" id="header-classes">Classes</h2>
+<dl>
+<dt id="SportClub.equipment.Equipment"><code class="flex name class">
+<span>class <span class="ident">Equipment</span></span>
+<span>(</span><span>equipment_id: int, name: str, category: str)</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">class Equipment:
+    &#34;&#34;&#34;
+    Клас, що представляє спортивне обладнання.
+
+    Attributes:
+        equipment_id (int): Унікальний ідентифікатор обладнання.
+        name (str): Назва обладнання.
+        category (str): Категорія обладнання (наприклад, &#34;cardio&#34;, &#34;strength&#34;).
+    &#34;&#34;&#34;
+
+    def __init__(self, equipment_id: int, name: str, category: str):
+        &#34;&#34;&#34;
+        Ініціалізація нового об’єкта обладнання.
+
+        Args:
+            equipment_id (int): Унікальний ID обладнання.
+            name (str): Назва обладнання.
+            category (str): Категорія обладнання.
+        &#34;&#34;&#34;
+        self.equipment_id = equipment_id
+        self.name = name
+        self.category = category
+
+    def use(self, member: Member):
+        &#34;&#34;&#34;
+        Симулює використання обладнання учасником клубу.
+
+        Args:
+            member (Member): Об’єкт члена клубу, який використовує обладнання.
+        &#34;&#34;&#34;
+        print(f&#34;[Equipment] {member.name} is using {self.name}&#34;)
+
+    def reset(self):
+        &#34;&#34;&#34;Скидає обладнання для наступного використання.&#34;&#34;&#34;
+        print(f&#34;[Equipment] {self.name} prepared for the next use:&#34;)
+
+    def __str__(self) -&gt; str:
+        &#34;&#34;&#34;
+        Повертає строкове представлення обладнання.
+
+        Returns:
+            str: Текстове представлення об’єкта Equipment.
+        &#34;&#34;&#34;
+        return f&#34;Equipment(id={self.equipment_id}, name={self.name}, category={self.category})&#34;</code></pre>
+</details>
+<div class="desc"><p>Клас, що представляє спортивне обладнання.</p>
+<h2 id="attributes">Attributes</h2>
+<dl>
+<dt><strong><code>equipment_id</code></strong> :&ensp;<code>int</code></dt>
+<dd>Унікальний ідентифікатор обладнання.</dd>
+<dt><strong><code>name</code></strong> :&ensp;<code>str</code></dt>
+<dd>Назва обладнання.</dd>
+<dt><strong><code>category</code></strong> :&ensp;<code>str</code></dt>
+<dd>Категорія обладнання (наприклад, "cardio", "strength").</dd>
+</dl>
+<p>Ініціалізація нового об’єкта обладнання.</p>
+<h2 id="args">Args</h2>
+<dl>
+<dt><strong><code>equipment_id</code></strong> :&ensp;<code>int</code></dt>
+<dd>Унікальний ID обладнання.</dd>
+<dt><strong><code>name</code></strong> :&ensp;<code>str</code></dt>
+<dd>Назва обладнання.</dd>
+<dt><strong><code>category</code></strong> :&ensp;<code>str</code></dt>
+<dd>Категорія обладнання.</dd>
+</dl></div>
+<h3>Methods</h3>
+<dl>
+<dt id="SportClub.equipment.Equipment.reset"><code class="name flex">
+<span>def <span class="ident">reset</span></span>(<span>self)</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def reset(self):
+    &#34;&#34;&#34;Скидає обладнання для наступного використання.&#34;&#34;&#34;
+    print(f&#34;[Equipment] {self.name} prepared for the next use:&#34;)</code></pre>
+</details>
+<div class="desc"><p>Скидає обладнання для наступного використання.</p></div>
+</dd>
+<dt id="SportClub.equipment.Equipment.use"><code class="name flex">
+<span>def <span class="ident">use</span></span>(<span>self, member: member.Member)</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def use(self, member: Member):
+    &#34;&#34;&#34;
+    Симулює використання обладнання учасником клубу.
+
+    Args:
+        member (Member): Об’єкт члена клубу, який використовує обладнання.
+    &#34;&#34;&#34;
+    print(f&#34;[Equipment] {member.name} is using {self.name}&#34;)</code></pre>
+</details>
+<div class="desc"><p>Симулює використання обладнання учасником клубу.</p>
+<h2 id="args">Args</h2>
+<dl>
+<dt><strong><code>member</code></strong> :&ensp;<code>Member</code></dt>
+<dd>Об’єкт члена клубу, який використовує обладнання.</dd>
+</dl></div>
+</dd>
+</dl>
+</dd>
+<dt id="SportClub.equipment.EquipmentFactory"><code class="flex name class">
+<span>class <span class="ident">EquipmentFactory</span></span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">class EquipmentFactory(ABC):
+    &#34;&#34;&#34;Абстрактна фабрика для створення обладнання.&#34;&#34;&#34;
+
+    @abstractmethod
+    def create_treadmill(self, eid: int) -&gt; Equipment:
+        &#34;&#34;&#34;Створює бігову доріжку.&#34;&#34;&#34;
+        pass
+
+    @abstractmethod
+    def create_bench(self, eid: int) -&gt; Equipment:
+        &#34;&#34;&#34;Створює силову лавку.&#34;&#34;&#34;
+        pass</code></pre>
+</details>
+<div class="desc"><p>Абстрактна фабрика для створення обладнання.</p></div>
+<h3>Ancestors</h3>
+<ul class="hlist">
+<li>abc.ABC</li>
+</ul>
+<h3>Subclasses</h3>
+<ul class="hlist">
+<li><a title="SportClub.equipment.ProGymEquipmentFactory" href="#SportClub.equipment.ProGymEquipmentFactory">ProGymEquipmentFactory</a></li>
+<li><a title="SportClub.equipment.SmallGymEquipmentFactory" href="#SportClub.equipment.SmallGymEquipmentFactory">SmallGymEquipmentFactory</a></li>
+</ul>
+<h3>Methods</h3>
+<dl>
+<dt id="SportClub.equipment.EquipmentFactory.create_bench"><code class="name flex">
+<span>def <span class="ident">create_bench</span></span>(<span>self, eid: int) ‑> <a title="SportClub.equipment.Equipment" href="#SportClub.equipment.Equipment">Equipment</a></span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@abstractmethod
+def create_bench(self, eid: int) -&gt; Equipment:
+    &#34;&#34;&#34;Створює силову лавку.&#34;&#34;&#34;
+    pass</code></pre>
+</details>
+<div class="desc"><p>Створює силову лавку.</p></div>
+</dd>
+<dt id="SportClub.equipment.EquipmentFactory.create_treadmill"><code class="name flex">
+<span>def <span class="ident">create_treadmill</span></span>(<span>self, eid: int) ‑> <a title="SportClub.equipment.Equipment" href="#SportClub.equipment.Equipment">Equipment</a></span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">@abstractmethod
+def create_treadmill(self, eid: int) -&gt; Equipment:
+    &#34;&#34;&#34;Створює бігову доріжку.&#34;&#34;&#34;
+    pass</code></pre>
+</details>
+<div class="desc"><p>Створює бігову доріжку.</p></div>
+</dd>
+</dl>
+</dd>
+<dt id="SportClub.equipment.EquipmentPool"><code class="flex name class">
+<span>class <span class="ident">EquipmentPool</span></span>
+<span>(</span><span>factory: <a title="SportClub.equipment.EquipmentFactory" href="#SportClub.equipment.EquipmentFactory">EquipmentFactory</a>,<br>pre_create: int = 2,<br>category: str = 'cardio')</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">class EquipmentPool:
+    &#34;&#34;&#34;
+    Пул об’єктів для обладнання (Object Pool Pattern).
+
+    Дозволяє повторно використовувати об’єкти обладнання без необхідності їх постійного створення.
+    &#34;&#34;&#34;
+
+    def __init__(self, factory: EquipmentFactory, pre_create: int = 2, category: str = &#34;cardio&#34;):
+        &#34;&#34;&#34;
+        Ініціалізація пулу обладнання.
+
+        Args:
+            factory (EquipmentFactory): Фабрика для створення обладнання.
+            pre_create (int): Кількість об’єктів для попереднього створення.
+            category (str): Категорія обладнання (&#34;cardio&#34; або &#34;strength&#34;).
+        &#34;&#34;&#34;
+        self._factory = factory
+        self._pool: queue.Queue[Equipment] = queue.Queue()
+        self._next_id = 1000
+        self._lock = threading.Lock()
+        self.category = category
+
+        for _ in range(pre_create):
+            self._pool.put(self._create_new())
+        print(f&#34;[EquipmentPool] Pre-created {pre_create} equipment(s) of category &#39;{category}&#39;&#34;)
+
+    def _create_new(self) -&gt; Equipment:
+        &#34;&#34;&#34;
+        Створює новий об’єкт обладнання за допомогою фабрики.
+
+        Returns:
+            Equipment: Новостворене обладнання.
+        &#34;&#34;&#34;
+        with self._lock:
+            eid = self._next_id
+            self._next_id += 1
+
+        if self.category == &#39;cardio&#39;:
+            eq = self._factory.create_treadmill(eid)
+        else:
+            eq = self._factory.create_bench(eid)
+        return eq
+
+    def acquire(self) -&gt; Equipment:
+        &#34;&#34;&#34;
+        Отримує обладнання з пулу. Якщо пул порожній, створює новий об’єкт.
+
+        Returns:
+            Equipment: Об’єкт обладнання.
+        &#34;&#34;&#34;
+        if not self._pool.empty():
+            eq = self._pool.get()
+            print(f&#34;[EquipmentPool] Acquired {eq} from pool&#34;)
+            return eq
+        else:
+            eq = self._create_new()
+            print(f&#34;[EquipmentPool] Pool empty — created new equipment {eq}&#34;)
+            return eq
+
+    def release(self, eq: Equipment) -&gt; None:
+        &#34;&#34;&#34;
+        Повертає обладнання назад у пул після використання.
+
+        Args:
+            eq (Equipment): Об’єкт, що повертається у пул.
+        &#34;&#34;&#34;
+        eq.reset()
+        self._pool.put(eq)
+        print(f&#34;[EquipmentPool] Released {eq} back to pool&#34;)</code></pre>
+</details>
+<div class="desc"><p>Пул об’єктів для обладнання (Object Pool Pattern).</p>
+<p>Дозволяє повторно використовувати об’єкти обладнання без необхідності їх постійного створення.</p>
+<p>Ініціалізація пулу обладнання.</p>
+<h2 id="args">Args</h2>
+<dl>
+<dt><strong><code>factory</code></strong> :&ensp;<code><a title="SportClub.equipment.EquipmentFactory" href="#SportClub.equipment.EquipmentFactory">EquipmentFactory</a></code></dt>
+<dd>Фабрика для створення обладнання.</dd>
+<dt><strong><code>pre_create</code></strong> :&ensp;<code>int</code></dt>
+<dd>Кількість об’єктів для попереднього створення.</dd>
+<dt><strong><code>category</code></strong> :&ensp;<code>str</code></dt>
+<dd>Категорія обладнання ("cardio" або "strength").</dd>
+</dl></div>
+<h3>Methods</h3>
+<dl>
+<dt id="SportClub.equipment.EquipmentPool.acquire"><code class="name flex">
+<span>def <span class="ident">acquire</span></span>(<span>self) ‑> <a title="SportClub.equipment.Equipment" href="#SportClub.equipment.Equipment">Equipment</a></span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def acquire(self) -&gt; Equipment:
+    &#34;&#34;&#34;
+    Отримує обладнання з пулу. Якщо пул порожній, створює новий об’єкт.
+
+    Returns:
+        Equipment: Об’єкт обладнання.
+    &#34;&#34;&#34;
+    if not self._pool.empty():
+        eq = self._pool.get()
+        print(f&#34;[EquipmentPool] Acquired {eq} from pool&#34;)
+        return eq
+    else:
+        eq = self._create_new()
+        print(f&#34;[EquipmentPool] Pool empty — created new equipment {eq}&#34;)
+        return eq</code></pre>
+</details>
+<div class="desc"><p>Отримує обладнання з пулу. Якщо пул порожній, створює новий об’єкт.</p>
+<h2 id="returns">Returns</h2>
+<dl>
+<dt><code><a title="SportClub.equipment.Equipment" href="#SportClub.equipment.Equipment">Equipment</a></code></dt>
+<dd>Об’єкт обладнання.</dd>
+</dl></div>
+</dd>
+<dt id="SportClub.equipment.EquipmentPool.release"><code class="name flex">
+<span>def <span class="ident">release</span></span>(<span>self,<br>eq: <a title="SportClub.equipment.Equipment" href="#SportClub.equipment.Equipment">Equipment</a>) ‑> None</span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">def release(self, eq: Equipment) -&gt; None:
+    &#34;&#34;&#34;
+    Повертає обладнання назад у пул після використання.
+
+    Args:
+        eq (Equipment): Об’єкт, що повертається у пул.
+    &#34;&#34;&#34;
+    eq.reset()
+    self._pool.put(eq)
+    print(f&#34;[EquipmentPool] Released {eq} back to pool&#34;)</code></pre>
+</details>
+<div class="desc"><p>Повертає обладнання назад у пул після використання.</p>
+<h2 id="args">Args</h2>
+<dl>
+<dt><strong><code>eq</code></strong> :&ensp;<code><a title="SportClub.equipment.Equipment" href="#SportClub.equipment.Equipment">Equipment</a></code></dt>
+<dd>Об’єкт, що повертається у пул.</dd>
+</dl></div>
+</dd>
+</dl>
+</dd>
+<dt id="SportClub.equipment.ProGymEquipmentFactory"><code class="flex name class">
+<span>class <span class="ident">ProGymEquipmentFactory</span></span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">class ProGymEquipmentFactory(EquipmentFactory):
+    &#34;&#34;&#34;Фабрика обладнання для преміум спортзалу.&#34;&#34;&#34;
+
+    def create_treadmill(self, eid: int) -&gt; Equipment:
+        return Equipment(eid, &#34;Treadmill Pro X&#34;, &#34;cardio&#34;)
+
+    def create_bench(self, eid: int) -&gt; Equipment:
+        return Equipment(eid, &#34;Pro Adjustable Bench&#34;, &#34;strength&#34;)</code></pre>
+</details>
+<div class="desc"><p>Фабрика обладнання для преміум спортзалу.</p></div>
+<h3>Ancestors</h3>
+<ul class="hlist">
+<li><a title="SportClub.equipment.EquipmentFactory" href="#SportClub.equipment.EquipmentFactory">EquipmentFactory</a></li>
+<li>abc.ABC</li>
+</ul>
+<h3>Inherited members</h3>
+<ul class="hlist">
+<li><code><b><a title="SportClub.equipment.EquipmentFactory" href="#SportClub.equipment.EquipmentFactory">EquipmentFactory</a></b></code>:
+<ul class="hlist">
+<li><code><a title="SportClub.equipment.EquipmentFactory.create_bench" href="#SportClub.equipment.EquipmentFactory.create_bench">create_bench</a></code></li>
+<li><code><a title="SportClub.equipment.EquipmentFactory.create_treadmill" href="#SportClub.equipment.EquipmentFactory.create_treadmill">create_treadmill</a></code></li>
+</ul>
+</li>
+</ul>
+</dd>
+<dt id="SportClub.equipment.SmallGymEquipmentFactory"><code class="flex name class">
+<span>class <span class="ident">SmallGymEquipmentFactory</span></span>
+</code></dt>
+<dd>
+<details class="source">
+<summary>
+<span>Expand source code</span>
+</summary>
+<pre><code class="python">class SmallGymEquipmentFactory(EquipmentFactory):
+    &#34;&#34;&#34;Фабрика обладнання для малого спортзалу.&#34;&#34;&#34;
+
+    def create_treadmill(self, eid: int) -&gt; Equipment:
+        return Equipment(eid, &#34;Treadmill Basic&#34;, &#34;cardio&#34;)
+
+    def create_bench(self, eid: int) -&gt; Equipment:
+        return Equipment(eid, &#34;Flat Bench&#34;, &#34;strength&#34;)</code></pre>
+</details>
+<div class="desc"><p>Фабрика обладнання для малого спортзалу.</p></div>
+<h3>Ancestors</h3>
+<ul class="hlist">
+<li><a title="SportClub.equipment.EquipmentFactory" href="#SportClub.equipment.EquipmentFactory">EquipmentFactory</a></li>
+<li>abc.ABC</li>
+</ul>
+<h3>Inherited members</h3>
+<ul class="hlist">
+<li><code><b><a title="SportClub.equipment.EquipmentFactory" href="#SportClub.equipment.EquipmentFactory">EquipmentFactory</a></b></code>:
+<ul class="hlist">
+<li><code><a title="SportClub.equipment.EquipmentFactory.create_bench" href="#SportClub.equipment.EquipmentFactory.create_bench">create_bench</a></code></li>
+<li><code><a title="SportClub.equipment.EquipmentFactory.create_treadmill" href="#SportClub.equipment.EquipmentFactory.create_treadmill">create_treadmill</a></code></li>
+</ul>
+</li>
+</ul>
+</dd>
+</dl>
+</section>
+</article>
+<nav id="sidebar">
+<div class="toc">
+<ul></ul>
+</div>
+<ul id="index">
+<li><h3>Super-module</h3>
+<ul>
+<li><code><a title="SportClub" href="index.html">SportClub</a></code></li>
+</ul>
+</li>
+<li><h3><a href="#header-classes">Classes</a></h3>
+<ul>
+<li>
+<h4><code><a title="SportClub.equipment.Equipment" href="#SportClub.equipment.Equipment">Equipment</a></code></h4>
+<ul class="">
+<li><code><a title="SportClub.equipment.Equipment.reset" href="#SportClub.equipment.Equipment.reset">reset</a></code></li>
+<li><code><a title="SportClub.equipment.Equipment.use" href="#SportClub.equipment.Equipment.use">use</a></code></li>
+</ul>
+</li>
+<li>
+<h4><code><a title="SportClub.equipment.EquipmentFactory" href="#SportClub.equipment.EquipmentFactory">EquipmentFactory</a></code></h4>
+<ul class="">
+<li><code><a title="SportClub.equipment.EquipmentFactory.create_bench" href="#SportClub.equipment.EquipmentFactory.create_bench">create_bench</a></code></li>
+<li><code><a title="SportClub.equipment.EquipmentFactory.create_treadmill" href="#SportClub.equipment.EquipmentFactory.create_treadmill">create_treadmill</a></code></li>
+</ul>
+</li>
+<li>
+<h4><code><a title="SportClub.equipment.EquipmentPool" href="#SportClub.equipment.EquipmentPool">EquipmentPool</a></code></h4>
+<ul class="">
+<li><code><a title="SportClub.equipment.EquipmentPool.acquire" href="#SportClub.equipment.EquipmentPool.acquire">acquire</a></code></li>
+<li><code><a title="SportClub.equipment.EquipmentPool.release" href="#SportClub.equipment.EquipmentPool.release">release</a></code></li>
+</ul>
+</li>
+<li>
+<h4><code><a title="SportClub.equipment.ProGymEquipmentFactory" href="#SportClub.equipment.ProGymEquipmentFactory">ProGymEquipmentFactory</a></code></h4>
+</li>
+<li>
+<h4><code><a title="SportClub.equipment.SmallGymEquipmentFactory" href="#SportClub.equipment.SmallGymEquipmentFactory">SmallGymEquipmentFactory</a></code></h4>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</main>
+<footer id="footer">
+<p>Generated by <a href="https://pdoc3.github.io/pdoc" title="pdoc: Python API documentation generator"><cite>pdoc</cite> 0.11.6</a>.</p>
+</footer>
+</body>
+</html>
